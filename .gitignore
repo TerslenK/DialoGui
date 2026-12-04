@@ -1,0 +1,26 @@
+# Local build and compiler state
+.gradle/
+.kotlin/
+build/
+
+# IDE-local configuration
+.idea/
+*.iml
+
+# Local Paper server (worlds, plugins, logs and downloaded libraries)
+run/
+logs/
+screenshots/
+
+# Local backup archives
+*-backup-*.zip
+
+# Python and Node tooling
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db

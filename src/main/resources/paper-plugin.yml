@@ -1,0 +1,8 @@
+name: DialoGui
+version: '1.0-SNAPSHOT'
+api-version: '26.3'
+main: io.terslenk.dialoGui.demo.DialoGuiTestPlugin
+loader: io.terslenk.dialoGui.DialoGuiPluginLoader
+commands:
+  testgui:
+    description: Opens the test GUI

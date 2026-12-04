@@ -1,0 +1,31 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "dialo_gui:inventory/item_slot.png",
+      "ascent": 8,
+      "height": 18,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "dialo_gui:inventory/player_background.png",
+      "ascent": 8,
+      "height": 72,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "dialo_gui:inventory/right_arrow.png",
+      "ascent": 8,
+      "height": 18,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

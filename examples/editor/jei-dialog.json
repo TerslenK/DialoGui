@@ -1,0 +1,225 @@
+{
+  "version": 2,
+  "gridWidth": 8,
+  "gridHeight": 17,
+  "globalRowHeight": 18,
+  "customBrushes": [],
+  "labels": [
+    { "text": "<", "x": 8, "y": 6, "size": 8, "color": "#ffffff" },
+    { "text": "1/12", "x": 66, "y": 6, "size": 8, "color": "#ffffff" },
+    { "text": ">", "x": 146, "y": 6, "size": 8, "color": "#ffffff" },
+    { "text": "Search...", "x": 8, "y": 286, "size": 8, "color": "#808080" },
+    { "text": "x", "x": 146, "y": 286, "size": 8, "color": "#ffffff" }
+  ],
+  "itemBodies": [],
+  "itemDefs": [
+    {
+      "char": "P",
+      "itemId": "minecraft:barrier",
+      "iconMode": "provider",
+      "font": "dialo_gui:default",
+      "glyph": "",
+      "width": 16,
+      "height": 16,
+      "hover": {
+        "mode": "custom",
+        "name": "Placeholder",
+        "nameColor": "#ff5555",
+        "lore": [
+          { "text": "Item slot preview", "color": "#aaaaaa" }
+        ],
+        "showId": false
+      },
+      "action": {
+        "type": "callback",
+        "key": "placeholder_item",
+        "command": "",
+        "url": ""
+      }
+    }
+  ],
+  "dialog": {
+    "type": "multiAction",
+    "title": { "text": "JEI", "useColor": false, "color": "#ffffff", "bold": false, "italic": false, "underlined": false },
+    "externalTitle": { "enabled": false, "text": "", "useColor": false, "color": "#ffffff" },
+    "canCloseWithEscape": true,
+    "pause": false,
+    "afterAction": "NONE",
+    "notice": { "custom": false, "button": { "label": "OK", "tooltip": "", "width": 150, "action": { "type": "callback", "key": "ok", "command": "", "url": "" } } },
+    "confirmation": { "yes": { "label": "Yes", "tooltip": "", "width": 150, "action": { "type": "callback", "key": "yes", "command": "", "url": "" } }, "no": { "label": "No", "tooltip": "", "width": 150, "action": { "type": "callback", "key": "no", "command": "", "url": "" } } },
+    "multiAction": {
+      "actions": [
+        { "label": "Click to Search...", "tooltip": "", "width": 150, "action": { "type": "callback", "key": "search_btn", "command": "", "url": "" } }
+      ],
+      "exitEnabled": false,
+      "exit": { "label": "Close", "tooltip": "", "width": 150, "action": { "type": "callback", "key": "close", "command": "", "url": "" } },
+      "columns": 1
+    },
+    "serverLinks": { "exitEnabled": false, "exit": { "label": "Back", "tooltip": "", "width": 200, "action": { "type": "callback", "key": "back", "command": "", "url": "" } }, "columns": 1, "buttonWidth": 200, "links": [] },
+    "inputs": []
+  },
+  "layers": [
+    {
+      "name": "Header Controls",
+      "visible": true,
+      "locked": false,
+      "cellW": 20,
+      "cellH": 20,
+      "renderW": 20,
+      "renderH": 20,
+      "offsetX": 0,
+      "offsetY": 0,
+      "grid": [
+        ["M", "M", "S", "S", "S", "S", "M", "M"],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "]
+      ],
+      "buttons": [
+        {
+          "name": "Prev Page",
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "hover": { "mode": "custom", "name": "Previous page", "nameColor": "#ffffff", "lore": [], "showId": false },
+          "action": { "type": "callback", "key": "prev", "command": "", "url": "" }
+        },
+        {
+          "name": "Next Page",
+          "x": 6,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "hover": { "mode": "custom", "name": "Next page", "nameColor": "#ffffff", "lore": [], "showId": false },
+          "action": { "type": "callback", "key": "next", "command": "", "url": "" }
+        }
+      ]
+    },
+    {
+      "name": "Panel Background",
+      "visible": true,
+      "locked": false,
+      "cellW": 20,
+      "cellH": 20,
+      "renderW": 20,
+      "renderH": 20,
+      "offsetX": 0,
+      "offsetY": 20,
+      "grid": [
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        ["S", "S", "S", "S", "S", "S", "S", "S"],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "]
+      ],
+      "buttons": []
+    },
+    {
+      "name": "Footer Controls",
+      "visible": true,
+      "locked": false,
+      "cellW": 20,
+      "cellH": 20,
+      "renderW": 20,
+      "renderH": 20,
+      "offsetX": 0,
+      "offsetY": -8,
+      "grid": [
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        ["S", "S", "S", "S", "S", "S", "S", "M"]
+      ],
+      "buttons": [
+        {
+          "name": "Search Button",
+          "x": 0,
+          "y": 16,
+          "w": 7,
+          "h": 1,
+          "hover": { "mode": "custom", "name": "Search", "nameColor": "#ffffff", "lore": [], "showId": false },
+          "action": { "type": "callback", "key": "search", "command": "", "url": "" }
+        },
+        {
+          "name": "Clear Button",
+          "x": 7,
+          "y": 16,
+          "w": 1,
+          "h": 1,
+          "hover": { "mode": "custom", "name": "Clear search", "nameColor": "#ffffff", "lore": [], "showId": false },
+          "action": { "type": "callback", "key": "clear", "command": "", "url": "" }
+        }
+      ]
+    },
+    {
+      "name": "Item Icons",
+      "visible": true,
+      "locked": false,
+      "cellW": 18,
+      "cellH": 18,
+      "renderW": 16,
+      "renderH": 16,
+      "offsetX": 8,
+      "offsetY": 24,
+      "grid": [
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        ["P", "P", "P", "P", "P", "P", "P", "P"],
+        [" ", " ", " ", " ", " ", " ", " ", " "],
+        [" ", " ", " ", " ", " ", " ", " ", " "]
+      ],
+      "buttons": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "dialogui-editor-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Maintainer scripts for the browser-based DialoGui editor",
+  "scripts": {
+    "verify": "python -B tools/verify_editor.py",
+    "test": "node --test tests/editor/GridEditor.test.cjs",
+    "check:bundle": "python tools/build_editor.py --check",
+    "build:editor": "python tools/build_editor.py"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

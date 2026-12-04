@@ -1,0 +1,31 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "dialo_gui:editor_brushes/brush_52.png",
+      "height": 18,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "dialo_gui:editor_brushes/brush_50.png",
+      "height": 72,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "dialo_gui:editor_brushes/brush_49.png",
+      "height": 18,
+      "ascent": 8,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

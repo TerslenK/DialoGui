@@ -1,0 +1,59 @@
+name: Build and verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  jvm:
+    name: JDK 25 and Paper
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Clean build, JVM tests, and Maven local publish
+        run: bash ./gradlew --no-daemon clean build publishToMavenLocal
+      - name: Upload JVM reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jvm-test-reports
+          path: |
+            build/reports/tests/test/
+            build/test-results/test/
+          if-no-files-found: warn
+      - name: Upload plugin and library JARs
+        uses: actions/upload-artifact@v4
+        with:
+          name: dialogui-artifacts
+          path: build/libs/*.jar
+          if-no-files-found: error
+
+  editor:
+    name: Editor and assets (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install image test dependency
+        run: python -m pip install -r tests/requirements.txt
+      - name: Verify both editor modes and assets
+        run: python -B tools/verify_editor.py

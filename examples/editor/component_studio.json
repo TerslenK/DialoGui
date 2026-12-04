@@ -1,0 +1,724 @@
+{
+  "version": 3,
+  "active": 0,
+  "customBrushes": [],
+  "screens": [
+    {
+      "id": "s1",
+      "name": "Settings",
+      "externalId": "example:settings",
+      "data": {
+        "version": 2,
+        "gridWidth": 9,
+        "gridHeight": 6,
+        "globalRowHeight": 18,
+        "layers": [
+          {
+            "name": "Default Layer",
+            "visible": true,
+            "locked": false,
+            "buttons": [],
+            "grid": [
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ]
+            ],
+            "cellW": 18,
+            "cellH": 18,
+            "renderW": 18,
+            "renderH": 18,
+            "offsetX": 0,
+            "offsetY": 0
+          }
+        ],
+        "labels": [],
+        "itemBodies": [],
+        "itemDefs": [],
+        "dialog": {
+          "type": "notice",
+          "title": {
+            "text": "Dialog Title",
+            "useColor": false,
+            "color": "#ffffff",
+            "bold": false,
+            "italic": false,
+            "underlined": false
+          },
+          "externalTitle": {
+            "enabled": false,
+            "text": "",
+            "useColor": false,
+            "color": "#ffffff"
+          },
+          "canCloseWithEscape": true,
+          "pause": false,
+          "afterAction": "CLOSE",
+          "notice": {
+            "custom": false,
+            "button": {
+              "label": "OK",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "ok",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            }
+          },
+          "confirmation": {
+            "yes": {
+              "label": "Yes",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "yes",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            },
+            "no": {
+              "label": "No",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "no",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            }
+          },
+          "multiAction": {
+            "actions": [
+              {
+                "label": "Action 1",
+                "tooltip": "",
+                "width": 150,
+                "action": {
+                  "type": "callback",
+                  "key": "action_1",
+                  "command": "",
+                  "url": "",
+                  "targetKind": "screen",
+                  "target": ""
+                }
+              }
+            ],
+            "exitEnabled": false,
+            "exit": {
+              "label": "Close",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "close",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            },
+            "columns": 1
+          },
+          "serverLinks": {
+            "exitEnabled": false,
+            "exit": {
+              "label": "Back",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "back",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            },
+            "columns": 1,
+            "buttonWidth": 200,
+            "links": [
+              {
+                "label": "Website",
+                "url": "https://example.com"
+              }
+            ]
+          },
+          "inputs": []
+        },
+        "jei": null
+      }
+    },
+    {
+      "id": "s2",
+      "name": "Counter component",
+      "externalId": "example:counter",
+      "data": {
+        "version": 2,
+        "gridWidth": 9,
+        "gridHeight": 6,
+        "globalRowHeight": 18,
+        "layers": [
+          {
+            "name": "Default Layer",
+            "visible": true,
+            "locked": false,
+            "buttons": [],
+            "grid": [
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ],
+              [
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " ",
+                " "
+              ]
+            ],
+            "cellW": 18,
+            "cellH": 18,
+            "renderW": 18,
+            "renderH": 18,
+            "offsetX": 0,
+            "offsetY": 0
+          }
+        ],
+        "labels": [],
+        "itemBodies": [],
+        "itemDefs": [],
+        "dialog": {
+          "type": "notice",
+          "title": {
+            "text": "Dialog Title",
+            "useColor": false,
+            "color": "#ffffff",
+            "bold": false,
+            "italic": false,
+            "underlined": false
+          },
+          "externalTitle": {
+            "enabled": false,
+            "text": "",
+            "useColor": false,
+            "color": "#ffffff"
+          },
+          "canCloseWithEscape": true,
+          "pause": false,
+          "afterAction": "CLOSE",
+          "notice": {
+            "custom": false,
+            "button": {
+              "label": "OK",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "ok",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            }
+          },
+          "confirmation": {
+            "yes": {
+              "label": "Yes",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "yes",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            },
+            "no": {
+              "label": "No",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "no",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            }
+          },
+          "multiAction": {
+            "actions": [
+              {
+                "label": "Action 1",
+                "tooltip": "",
+                "width": 150,
+                "action": {
+                  "type": "callback",
+                  "key": "action_1",
+                  "command": "",
+                  "url": "",
+                  "targetKind": "screen",
+                  "target": ""
+                }
+              }
+            ],
+            "exitEnabled": false,
+            "exit": {
+              "label": "Close",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "close",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            },
+            "columns": 1
+          },
+          "serverLinks": {
+            "exitEnabled": false,
+            "exit": {
+              "label": "Back",
+              "tooltip": "",
+              "width": 150,
+              "action": {
+                "type": "callback",
+                "key": "back",
+                "command": "",
+                "url": "",
+                "targetKind": "screen",
+                "target": ""
+              }
+            },
+            "columns": 1,
+            "buttonWidth": 200,
+            "links": [
+              {
+                "label": "Website",
+                "url": "https://example.com"
+              }
+            ]
+          },
+          "inputs": []
+        },
+        "jei": null
+      }
+    }
+  ],
+  "studio": {
+    "version": 1,
+    "components": [
+      {
+        "id": "counter",
+        "name": "Counter",
+        "screenId": "s2"
+      }
+    ],
+    "callbacks": [],
+    "variables": {
+      "s1": {
+        "volume": 50,
+        "enabled": false,
+        "query": "",
+        "page": 0,
+        "selected": ""
+      },
+      "s2": {
+        "count": 0
+      }
+    },
+    "layouts": {
+      "s1": [
+        {
+          "id": "left",
+          "kind": "component",
+          "x": 12,
+          "y": 12,
+          "width": 132,
+          "height": 28,
+          "z": 0,
+          "visible": true,
+          "enabled": true,
+          "label": "Component",
+          "tooltip": "",
+          "bind": "",
+          "action": "none",
+          "target": "",
+          "component": "counter",
+          "asset": "",
+          "selectedAsset": "",
+          "disabledAsset": "",
+          "leftAsset": "",
+          "middleAsset": "",
+          "rightAsset": "",
+          "rule": "normal",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "options": [
+            "quiet",
+            "normal",
+            "loud"
+          ],
+          "source": "static",
+          "columns": 8,
+          "rows": 2,
+          "items": [
+            "minecraft:diamond",
+            "minecraft:emerald",
+            "minecraft:gold_ingot"
+          ],
+          "queryBind": "query",
+          "pageBind": "page"
+        },
+        {
+          "id": "right",
+          "kind": "component",
+          "x": 168,
+          "y": 12,
+          "width": 132,
+          "height": 28,
+          "z": 0,
+          "visible": true,
+          "enabled": true,
+          "label": "Component",
+          "tooltip": "",
+          "bind": "",
+          "action": "none",
+          "target": "",
+          "component": "counter",
+          "asset": "",
+          "selectedAsset": "",
+          "disabledAsset": "",
+          "leftAsset": "",
+          "middleAsset": "",
+          "rightAsset": "",
+          "rule": "normal",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "options": [
+            "quiet",
+            "normal",
+            "loud"
+          ],
+          "source": "static",
+          "columns": 8,
+          "rows": 2,
+          "items": [
+            "minecraft:diamond",
+            "minecraft:emerald",
+            "minecraft:gold_ingot"
+          ],
+          "queryBind": "query",
+          "pageBind": "page"
+        },
+        {
+          "id": "enabled",
+          "kind": "toggle",
+          "x": 12,
+          "y": 60,
+          "width": 132,
+          "height": 28,
+          "z": 0,
+          "visible": true,
+          "enabled": true,
+          "label": "Enabled",
+          "tooltip": "",
+          "bind": "enabled",
+          "action": "none",
+          "target": "",
+          "component": "",
+          "asset": "",
+          "selectedAsset": "",
+          "disabledAsset": "",
+          "leftAsset": "",
+          "middleAsset": "",
+          "rightAsset": "",
+          "rule": "normal",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "options": [
+            "quiet",
+            "normal",
+            "loud"
+          ],
+          "source": "static",
+          "columns": 8,
+          "rows": 2,
+          "items": [
+            "minecraft:diamond",
+            "minecraft:emerald",
+            "minecraft:gold_ingot"
+          ],
+          "queryBind": "query",
+          "pageBind": "page"
+        },
+        {
+          "id": "volume",
+          "kind": "range",
+          "x": 12,
+          "y": 100,
+          "width": 132,
+          "height": 28,
+          "z": 0,
+          "visible": true,
+          "enabled": true,
+          "label": "Volume",
+          "tooltip": "",
+          "bind": "volume",
+          "action": "none",
+          "target": "",
+          "component": "",
+          "asset": "",
+          "selectedAsset": "",
+          "disabledAsset": "",
+          "leftAsset": "",
+          "middleAsset": "",
+          "rightAsset": "",
+          "rule": "normal",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "options": [
+            "quiet",
+            "normal",
+            "loud"
+          ],
+          "source": "static",
+          "columns": 8,
+          "rows": 2,
+          "items": [
+            "minecraft:diamond",
+            "minecraft:emerald",
+            "minecraft:gold_ingot"
+          ],
+          "queryBind": "query",
+          "pageBind": "page"
+        },
+        {
+          "id": "catalog",
+          "kind": "items",
+          "x": 12,
+          "y": 140,
+          "width": 144,
+          "height": 36,
+          "z": 0,
+          "visible": true,
+          "enabled": true,
+          "label": "Items",
+          "tooltip": "",
+          "bind": "selected",
+          "action": "none",
+          "target": "",
+          "component": "",
+          "asset": "",
+          "selectedAsset": "",
+          "disabledAsset": "",
+          "leftAsset": "",
+          "middleAsset": "",
+          "rightAsset": "",
+          "rule": "normal",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "options": [
+            "quiet",
+            "normal",
+            "loud"
+          ],
+          "source": "catalog",
+          "columns": 8,
+          "rows": 2,
+          "items": [
+            "minecraft:diamond",
+            "minecraft:emerald",
+            "minecraft:gold_ingot"
+          ],
+          "queryBind": "query",
+          "pageBind": "page"
+        }
+      ],
+      "s2": [
+        {
+          "id": "count",
+          "kind": "button",
+          "x": 0,
+          "y": 0,
+          "width": 132,
+          "height": 28,
+          "z": 0,
+          "visible": true,
+          "enabled": true,
+          "label": "Count",
+          "tooltip": "",
+          "bind": "count",
+          "action": "increment",
+          "target": "count",
+          "component": "",
+          "asset": "",
+          "selectedAsset": "",
+          "disabledAsset": "",
+          "leftAsset": "",
+          "middleAsset": "",
+          "rightAsset": "",
+          "rule": "normal",
+          "min": 0,
+          "max": 100,
+          "step": 5,
+          "options": [
+            "quiet",
+            "normal",
+            "loud"
+          ],
+          "source": "static",
+          "columns": 8,
+          "rows": 2,
+          "items": [
+            "minecraft:diamond",
+            "minecraft:emerald",
+            "minecraft:gold_ingot"
+          ],
+          "queryBind": "query",
+          "pageBind": "page"
+        }
+      ]
+    }
+  }
+}
